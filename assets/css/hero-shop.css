@@ -1,0 +1,41 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+    font-family: Montserrat;
+}
+.container{
+    width: 1440px;
+    height: 1024px;
+    margin-inline: auto;
+    background-image: url('/assets/img/hero-shop.png');
+    text-align: center;
+   
+}
+ .container h2{
+    font-size: 80px;
+    line-height: 81px;
+    color: white;
+     padding-top: 313px; 
+     margin-left: 260px;
+     margin-right: 260px;
+     margin-bottom: 24PX;
+ }
+ .container p{
+    font-size: 30px;
+    line-height: 37px;
+     margin-left: 360px;
+     margin-right: 360px;
+     margin-bottom: 40px;
+    color: white;
+ }
+.container a{
+    display: inline-block;
+    padding: 16px 40px;
+    color: white;
+    background-color: #094BAC;
+    border-radius: 42px;
+    text-decoration: none;
+} 
